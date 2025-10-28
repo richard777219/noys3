@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Descubra produtos tecnológicos inovadores na Novyx, com links diretos para compras na Amazon. Tecnologia, qualidade e confiança em cada produto." />
+  <meta name="keywords" content="tecnologia, inovação, produtos, celulares, acessórios, Amazon, Novyx" />
+  <title>Novyx - Tecnologia e Inovação</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #0a0f14;
+      color: #e5f9ff;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      background: linear-gradient(180deg, #0a0f14 0%, #0e1622 100%);
+    }
+
+    .logo {
+      font-size: 4rem;
+      color: #00f0ff;
+      font-weight: 700;
+      text-shadow: 0 0 20px #00f0ff;
+    }
+
+    .subtitle {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #b8eaff;
+    }
+
+    .buttons {
+      margin-top: 40px;
+    }
+
+    .btn {
+      background: #00f0ff;
+      color: #0a0f14;
+      padding: 15px 40px;
+      margin: 10px;
+      border: none;
+      border-radius: 30px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.3s;
+      font-size: 1rem;
+      text-transform: uppercase;
+    }
+
+    .btn:hover {
+      box-shadow: 0 0 20px #00f0ff;
+      transform: scale(1.05);
+    }
+
+    .btn:focus {
+      outline: 2px solid #00f0ff;
+      outline-offset: 2px;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      text-align: center;
+      display: none;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    h2 {
+      color: #00f0ff;
+      margin-bottom: 20px;
+      font-size: 2rem;
+    }
+
+    .product-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      background: #101820;
+      padding: 20px;
+      border-radius: 15px;
+      box-shadow: 0 0 15px #00131a;
+      transition: 0.3s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .product:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 25px #00f0ff33;
+    }
+
+    .product a {
+      text-decoration: none;
+      color: #00f0ff;
+      font-weight: 600;
+      text-align: center;
+    }
+
+    .disclaimer {
+      font-size: 0.8rem;
+      color: #b8eaff;
+      margin-top: 20px;
+      padding: 10px;
+      background: #101820;
+      border-radius: 10px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      background-color: #0b131b;
+      color: #b8eaff;
+      margin-top: 60px;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    .active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1 class="logo">Novyx</h1>
+    <p class="subtitle">Tecnologia, qualidade e confiança em cada produto.</p>
+    <div class="buttons">
+      <button class="btn" onclick="showSection('produtos')">Ver Produtos</button>
+      <button class="btn" onclick="showSection('sobre')">Saber Mais Sobre</button>
+      <button class="btn" onclick="scrollToTop()">Início</button>
+    </div>
+  </header>
+
+  <section id="produtos">
+    <h2>Produtos Disponíveis</h2>
+    <div class="product-list">
+      <div class="product">
+        <a href="https://amzn.to/4hmJDtK" target="_blank" rel="noopener">Poco X7 Pro</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4708Lmw" target="_blank" rel="noopener">Poco X6 Pro 5G</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/49dLjn6" target="_blank" rel="noopener">Moto G05</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4njzDmp" target="_blank" rel="noopener">Galaxy A17 5G</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/3JnrOOv" target="_blank" rel="noopener">Galaxy A16 LTE</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/3KYSEgp" target="_blank" rel="noopener">Redmi Note 14</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/3KTuMLh" target="_blank" rel="noopener">iPhone 14</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/47oVdQv" target="_blank" rel="noopener">Carregador Portátil</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/3L6m3oR" target="_blank" rel="noopener">Cabo USB-C</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4hm3rx6" target="_blank" rel="noopener">Carregador Turbo 30W</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4ql13el" target="_blank" rel="noopener">Fone GM2 Pro Max</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/47zmi4B" target="_blank" rel="noopener">Fone Bluetooth</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/3L6mm2Z" target="_blank" rel="noopener">Kit Gamer com Headset</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/48AOo0p" target="_blank" rel="noopener">Kit Teclado Vermelho</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/3LksFA2" target="_blank" rel="noopener">Kit Teclado e Mouse LED</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/3Lihbgx" target="_blank" rel="noopener">Smartwatch Peaje</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4qwA6Er" target="_blank" rel="noopener">Relógio Inteligente</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/433HbT4" target="_blank" rel="noopener">Tablet DIVENT 3</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4nwtbbL" target="_blank" rel="noopener">Galaxy Tab S10 Lite</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4oLnZSx" target="_blank" rel="noopener">iPhone 13</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4nJVCDn" target="_blank" rel="noopener">Poco C75</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/43EpBVI" target="_blank" rel="noopener">Motorola Edge 60 Fusion</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4qtRGJp" target="_blank" rel="noopener">Fone Bluetooth 5.3</a>
+      </div>
+      <div class="product">
+        <a href="https://amzn.to/4oDC4kF" target="_blank" rel="noopener">Fones Bluetooth 5.3 Pro</a>
+      </div>
+    </div>
+    <div class="disclaimer">
+      <p><strong>Aviso:</strong> Este site contém links de afiliados da Amazon. Ao clicar e comprar, você ajuda a Novyx sem custo extra para você. Todos os produtos são oficiais e 100% confiáveis, com garantia e procedência verificada.</p>
+    </div>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre a Marca Novyx</h2>
+    <p>A <strong>Novyx</strong> é uma marca que nasceu com o propósito de trazer inovação, qualidade e confiança para o mundo da tecnologia.</p>
+    <p>Nossos produtos são escolhidos com cuidado, priorizando desempenho e durabilidade. Cada item é testado e aprovado para garantir a melhor experiência para você.</p>
+    <p>📦 Todos os produtos são <strong>oficiais e 100% confiáveis</strong>, com garantia e procedência verificada.</p>
+    <p>👤 O fundador, <strong>Richard</strong>, criou a Novyx com a missão de conectar pessoas à tecnologia de forma acessível, moderna e segura.</p>
+    <p>💡 Com milhares de clientes satisfeitos, a Novyx é sinônimo de <strong>inovação e confiança</strong>.</p>
+  </section>
+
+  <footer>
+    <p>© 2024 Novyx - Todos os direitos reservados.</p>
+    <p>Desenvolvido com 💙 por Richard & Equipe Novyx</p>
+  </footer>
+
+  <script>
+    function showSection(id) {
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+      document.getElementById(id).classList.add("active");
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      document.querySelectorAll("section").forEach(sec => sec.classList.remove("active"));
+    }
+  </script>
+</body>
+</html>
